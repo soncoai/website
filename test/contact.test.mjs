@@ -62,7 +62,7 @@ test("the message carries the submission, base64-encoded, with the sender as Rep
     assert.equal(headers["Content-Transfer-Encoding"], "base64");
 
     const subject = Buffer.from(headers.Subject.slice(10, -2), "base64").toString("utf8");
-    assert.equal(subject, "Demo request — Costa Homes");
+    assert.equal(subject, "Question — Costa Homes");
 
     const text = Buffer.from(body.replace(/\r\n/g, ""), "base64").toString("utf8");
     assert.match(text, /Agency: {3}Costa Homes/);

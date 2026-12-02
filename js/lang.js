@@ -2,12 +2,19 @@
      data-es                    an element's content, markup allowed
      data-es-alt, -es-content   that attribute
      data-lang="es"             a whole block (the legal texts)
-   Runs before Alpine, so <html lang> is set when the header reads it. */
+     data-signup="plan=free"    a link to signing up, in the page's language
+   Runs before Alpine, so <html lang> is set when the header reads it, and
+   signupHref() is there for a link Alpine builds; lang-change tells it. */
 (() => {
     const SUPPORTED = ["en", "es"];
     const KEY = "sonco-lang";
     // The old site's key
     const LEGACY_KEY = "sonnco-lang";
+    const SIGNUP = "https://app.sonco.ai/";
+
+    // Signing up opens on the plan pressed and in the language read here
+    window.signupHref = (query, lang = document.documentElement.lang) =>
+        SIGNUP + "?" + [query, `lang=${lang}`].filter(Boolean).join("&");
 
     function initial() {
         let stored = null;
@@ -43,8 +50,10 @@
             }
         }
         for (const el of document.querySelectorAll("[data-lang]")) el.hidden = el.dataset.lang !== lang;
-        // The demo form's language, for the Worker
+        // The contact form's language, for the Worker
         for (const input of document.querySelectorAll('input[name="lang"]')) input.value = lang;
+        for (const link of document.querySelectorAll("[data-signup]")) link.href = window.signupHref(link.dataset.signup, lang);
+        window.dispatchEvent(new CustomEvent("lang-change", { detail: lang }));
     }
 
     window.setLang = (lang) => {

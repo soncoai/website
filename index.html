@@ -33,9 +33,9 @@
             as="font"
             type="font/woff2"
             crossorigin>
-        <link rel="stylesheet" href="/css/site.css?v=43">
-        <script defer src="/js/contact-form.js?v=43"></script>
-        <script defer src="/js/lang.js?v=43"></script>
+        <link rel="stylesheet" href="/css/site.css?v=44">
+        <script defer src="/js/contact-form.js?v=44"></script>
+        <script defer src="/js/lang.js?v=44"></script>
         <script defer src="/js/alpine.min.js"></script>
     </head>
     <body>
@@ -201,8 +201,8 @@
             <p
                 data-es="Tus inmuebles, la publicación en portales, el CRM y tu web en un solo lugar. Creado por un agente inmobiliario de aquí, no por una empresa de software."
                 class="max-w-xl mx-auto mb-8 text-pretty text-[17px] leading-[1.6] text-muted md:mb-10 md:max-w-2xl md:text-xl">Your listings, portal publishing, CRM, and website in one place. Built by a local estate agent, not a software company.</p>
-            <div class="mb-14 md:mb-24"><a href="#book-demo" class="btn btn-lg gap-2 pe-7"><span
-                data-es="Reserva una demo">Book a demo</span><svg
+            <div class="mb-14 md:mb-24"><a href="https://app.sonco.ai/?plan=free" data-signup="plan=free" class="btn btn-lg gap-2 pe-7"><span
+                data-es="Empieza gratis">Start free</span><svg
                     aria-hidden="true"
                     class="size-[18px] shrink-0"><use href="#arrow-right" /></svg></a></div>
             <div
@@ -858,7 +858,8 @@
         </section>
         <section
             id="pricing"
-            x-data="{ period: 'monthly' }"
+            x-data="{ period: 'monthly', lang: document.documentElement.lang }"
+            x-on:lang-change.window="lang = $event.detail"
             class="px-5 py-16 bg-white md:px-10 md:py-24">
             <div class="max-w-350 mx-auto">
                 <h2
@@ -898,7 +899,7 @@
 
                 <div class="grid gap-4 md:grid-cols-2 md:gap-8 xl:grid-cols-4">
                     <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
-                        <h3 data-es="Gratis" class="text-[17px] font-medium text-ink">Free</h3>
+                        <h3 data-es="Free" class="text-[17px] font-medium text-ink">Free</h3>
                         <div class="mt-5 mb-8">
                             <p class="flex flex-wrap items-baseline gap-x-2">
                                 <span
@@ -953,9 +954,10 @@
                         </ul>
                         <div class="mt-auto pt-8">
                             <a
-                                href="#book-demo"
-                                data-es="Solicita una demo"
-                                class="btn-soft w-full">Request a demo</a>
+                                href="https://app.sonco.ai/?plan=free"
+                                data-signup="plan=free"
+                                data-es="Empieza gratis"
+                                class="btn-soft w-full">Start free</a>
                         </div>
                     </article>
                     <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
@@ -1030,9 +1032,10 @@
                         </ul>
                         <div class="mt-auto pt-8">
                             <a
-                                href="#book-demo"
-                                data-es="Solicita una demo"
-                                class="btn-soft w-full">Request a demo</a>
+                                x-bind:href="signupHref('plan=solo&interval=' + (period === 'yearly' ? 'year' : 'month'), lang)"
+                                href="https://app.sonco.ai/?plan=solo&interval=month"
+                                data-es="Empieza ahora"
+                                class="btn-soft w-full">Get started</a>
                         </div>
                     </article>
                     <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
@@ -1111,9 +1114,10 @@
                         </ul>
                         <div class="mt-auto pt-8">
                             <a
-                                href="#book-demo"
-                                data-es="Solicita una demo"
-                                class="btn w-full">Request a demo</a>
+                                x-bind:href="signupHref('plan=small&interval=' + (period === 'yearly' ? 'year' : 'month'), lang)"
+                                href="https://app.sonco.ai/?plan=small&interval=month"
+                                data-es="Empieza ahora"
+                                class="btn w-full">Get started</a>
                         </div>
                     </article>
                     <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
@@ -1180,7 +1184,7 @@
                         </ul>
                         <div class="mt-auto pt-8">
                             <a
-                                href="#book-demo"
+                                href="#contact"
                                 data-es="Escríbenos"
                                 class="btn-soft w-full">Get in touch</a>
                         </div>
@@ -1196,9 +1200,9 @@
                             data-es="Preguntas"
                             class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Questions</h2>
                         <p
-                            data-es='Las preguntas que más nos hacen las agencias. Si la tuya no está aquí, <a href="#book-demo" class="underline decoration-line underline-offset-3">escríbenos</a>.'
+                            data-es='Las preguntas que más nos hacen las agencias. Si la tuya no está aquí, <a href="#contact" class="underline decoration-line underline-offset-3">escríbenos</a>.'
                             class="text-[17px] leading-[1.6] text-muted">The questions agencies ask us most. If yours isn&rsquo;t here, just <a
-                                href="#book-demo"
+                                href="#contact"
                                 class="underline decoration-line underline-offset-3">get in touch</a>.</p>
                     </div>
                     <div x-data="{ open: 1 }" class="border-t border-zinc-100">
@@ -1414,10 +1418,10 @@
                                 class="grid transition-[grid-template-rows] duration-300 ease-out">
                                 <div class="overflow-hidden">
                                     <p
-                                        data-es='Por supuesto. <a href="#book-demo" class="underline decoration-line underline-offset-3">Reserva una demo</a> y te enseñamos Sonco funcionando con tus propios inmuebles, sin compromiso.'
+                                        data-es='Por supuesto. <a href="#contact" class="underline decoration-line underline-offset-3">Escríbenos</a> y te enseñamos Sonco funcionando con tus propios inmuebles, sin compromiso. O empieza gratis y pruébalo tú mismo.'
                                         class="max-w-prose pb-6 text-[15.5px] leading-[1.7] text-muted">Of course. <a
-                                            href="#book-demo"
-                                            class="underline decoration-line underline-offset-3">Book a demo</a> and we&rsquo;ll show you Sonco working with your own listings, with no commitment.</p>
+                                            href="#contact"
+                                            class="underline decoration-line underline-offset-3">Ask us</a> and we&rsquo;ll show you Sonco working with your own listings, with no commitment. Or start free and try it yourself.</p>
                                 </div>
                             </div>
                         </div>
@@ -1426,21 +1430,21 @@
             </div>
         </section>
         <section
-            id="book-demo"
+            id="contact"
             class="px-5 py-20 bg-linear-to-b from-[oklch(0.30_0.006_265)] to-[oklch(0.13_0.003_265)] md:px-10 md:py-28">
             <div class="max-w-290 mx-auto">
                 <div class="text-center">
                     <h2
-                        data-es="Dedica tu tiempo a cerrar ventas, no a teclear."
-                        class="max-w-xl mx-auto text-[clamp(1.75rem,1.51rem+1.09vw,2.25rem)] font-medium leading-[1.12] tracking-[-0.028em] text-white">Spend your time closing, not typing.</h2>
+                        data-es="¿Tienes preguntas?"
+                        class="max-w-xl mx-auto text-[clamp(1.75rem,1.51rem+1.09vw,2.25rem)] font-medium leading-[1.12] tracking-[-0.028em] text-white">Have questions?</h2>
                     <p
-                        data-es="20 minutos, con tus propios inmuebles. Sin compromiso, y en cada agencia que se da de alta estoy yo en la llamada de puesta en marcha."
-                        class="max-w-lg mx-auto mt-5 text-[17px] leading-[1.6] text-pretty text-white/80">20 minutes, on your own listings. No commitment — and every agency that signs up gets me on the setup call.</p>
+                        data-es="Cuéntanos sobre tu agencia y pregúntanos lo que quieras. Te respondemos en un día laborable, y con gusto te enseñamos Sonco con tus propios inmuebles."
+                        class="max-w-lg mx-auto mt-5 text-[17px] leading-[1.6] text-pretty text-white/80">Tell us about your agency and ask us anything. We reply within one working day, and we&rsquo;re happy to show you Sonco with your own listings.</p>
                     <div
                         class="w-full max-w-[425px] mx-auto mt-10 p-6 text-start bg-white rounded-lg md:mt-12 md:p-10">
                         <!-- No script: the browser validates, the Worker redirects to /thanks.html -->
                         <form
-                            x-data="bookDemoForm()"
+                            x-data="contactForm()"
                             x-on:submit.prevent="submit()"
                             x-on:input="recheck($event.target)"
                             x-on:change="recheck($event.target)"
@@ -1518,6 +1522,18 @@
                                             d="m6 9 6 6 6-6" /></svg>
                                 </div>
                             </div>
+                            <div>
+                                <label
+                                    for="f-message"
+                                    data-es="Tu pregunta"
+                                    class="label">Your question</label>
+                                <textarea
+                                    id="f-message"
+                                    name="message"
+                                    rows="4"
+                                    maxlength="2000"
+                                    class="field"></textarea>
+                            </div>
                             <!-- Honeypot: a filled one is answered as a success -->
                             <input
                                 name="website"
@@ -1534,8 +1550,8 @@
                                 x-bind:disabled="sending"
                                 x-bind:class="sending && 'opacity-60'"
                                 type="submit"
-                                data-es="Solicita una demo"
-                                class="btn w-full mt-2 rounded-lg">Request a demo</button>
+                                data-es="Enviar"
+                                class="btn w-full mt-2 rounded-lg">Send</button>
                             <p
                                 x-show="failed"
                                 x-cloak
