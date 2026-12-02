@@ -33,9 +33,9 @@
             as="font"
             type="font/woff2"
             crossorigin>
-        <link rel="stylesheet" href="/css/site.css?v=42">
-        <script defer src="/js/contact-form.js?v=42"></script>
-        <script defer src="/js/lang.js?v=42"></script>
+        <link rel="stylesheet" href="/css/site.css?v=43">
+        <script defer src="/js/contact-form.js?v=43"></script>
+        <script defer src="/js/lang.js?v=43"></script>
         <script defer src="/js/alpine.min.js"></script>
     </head>
     <body>
@@ -860,7 +860,7 @@
             id="pricing"
             x-data="{ period: 'monthly' }"
             class="px-5 py-16 bg-white md:px-10 md:py-24">
-            <div class="max-w-290 mx-auto">
+            <div class="max-w-350 mx-auto">
                 <h2
                     data-es="Precios que se adaptan a tu negocio"
                     class="mb-9 text-center text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em] md:mb-12">Pricing that fits your business</h2>
@@ -896,7 +896,68 @@
                     </div>
                 </div>
 
-                <div class="grid gap-4 md:grid-cols-3 md:gap-8">
+                <div class="grid gap-4 md:grid-cols-2 md:gap-8 xl:grid-cols-4">
+                    <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
+                        <h3 data-es="Gratis" class="text-[17px] font-medium text-ink">Free</h3>
+                        <div class="mt-5 mb-8">
+                            <p class="flex flex-wrap items-baseline gap-x-2">
+                                <span
+                                    class="text-[40px] font-medium leading-none tracking-[-0.03em] text-ink md:text-4xl">0&nbsp;€</span>
+                                <span data-es="para siempre" class="text-base text-muted">forever</span>
+                            </p>
+                            <!-- Keeps the four lists level -->
+                            <div
+                                x-bind:data-shown="period === 'yearly'"
+                                aria-hidden="true"
+                                class="reveal">
+                                <div>
+                                    <p class="pt-2.5"><span
+                                        class="invisible inline-block px-2.5 py-1 text-[13px] rounded-full">&nbsp;</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-es="Todo incluido:" class="mb-3 text-sm text-muted">Everything included:</h4>
+                        <ul class="space-y-2.5 text-[15px] leading-[1.55] text-muted">
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="1 usuario, 1 oficina">1 user, 1 office</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Inmuebles ilimitados">Unlimited properties</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Contactos ilimitados">Unlimited contacts</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="La web de tu agencia">Your agency's website</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Publicación en todos los feeds disponibles">Publish to all supported feeds</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Todas las funciones de IA">All AI features</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Almacenamiento">Storage</span></li>
+                            <li class="flex items-center gap-3"><span
+                                aria-hidden="true"
+                                class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Correos electrónicos">Emails</span></li>
+                        </ul>
+                        <div class="mt-auto pt-8">
+                            <a
+                                href="#book-demo"
+                                data-es="Solicita una demo"
+                                class="btn-soft w-full">Request a demo</a>
+                        </div>
+                    </article>
                     <article class="flex flex-col p-7 bg-zinc-75 rounded-lg md:p-8">
                         <h3 data-es="Agente independiente" class="text-[17px] font-medium text-ink">Solo agent</h3>
                         <div class="mt-5 mb-8">
@@ -935,7 +996,7 @@
                             <li class="flex items-center gap-3"><span
                                 aria-hidden="true"
                                 class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
-                                    class="size-3"><use href="#check" /></svg></span><span data-es="1 usuario, 1 oficina">1 user, 1 office</span></li>
+                                    class="size-3"><use href="#check" /></svg></span><span data-es="Hasta 3 usuarios, 1 oficina">Up to 3 users, 1 office</span></li>
                             <li class="flex items-center gap-3"><span
                                 aria-hidden="true"
                                 class="flex size-4.5 shrink-0 items-center justify-center text-zinc-700 bg-zinc-200 rounded-full"><svg
@@ -1065,7 +1126,7 @@
                                     data-es="A medida"
                                     class="text-[40px] font-medium leading-none tracking-[-0.03em] text-ink md:text-4xl">Custom</span>
                             </p>
-                            <!-- Keeps the three lists level -->
+                            <!-- Keeps the four lists level -->
                             <div
                                 x-bind:data-shown="period === 'yearly'"
                                 aria-hidden="true"
