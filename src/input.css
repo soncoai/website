@@ -221,3 +221,49 @@
 @keyframes brick-charge-1 { 0%, 14% { fill: transparent; } 15%, 96% { fill: var(--color-white); } 97%, 100% { fill: transparent; } }
 @keyframes brick-charge-2 { 0%, 44% { fill: transparent; } 45%, 96% { fill: var(--color-white); } 97%, 100% { fill: transparent; } }
 @keyframes brick-charge-3 { 0%, 74% { fill: transparent; } 75%, 96% { fill: var(--color-white); } 97%, 100% { fill: transparent; } }
+
+/* Motion: one easing for every entrance, quick to start and long to settle */
+:root {
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* The hero arrives on load, in CSS alone, so nothing waits on a script.
+   Reduced motion drops the animation and leaves it where it rests */
+[data-enter] {
+  animation: enter 800ms var(--ease-settle) var(--delay, 0ms) both;
+}
+
+[data-enter-shot] {
+  animation-name: enter-shot;
+  animation-duration: 1100ms;
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+    filter: blur(4px);
+  }
+}
+
+/* No blur on the screenshot: a blurred 2880px image is heavy to paint */
+@keyframes enter-shot {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+}
+
+/* Below the fold, a block fades up once as it scrolls in (js/motion.js).
+   Hidden only once that script has run, so a page without it shows everything */
+.motion [data-reveal] {
+  transition:
+    opacity 700ms var(--ease-settle),
+    translate 700ms var(--ease-settle);
+  transition-delay: var(--delay, 0ms);
+}
+
+.motion [data-reveal]:not([data-revealed]) {
+  opacity: 0;
+  translate: 0 12px;
+}
