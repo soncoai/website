@@ -29,8 +29,8 @@
         as="font"
         type="font/woff2"
         crossorigin>
-    <link rel="stylesheet" href="/css/site.css?v=45">
-    <script defer src="/js/lang.js?v=45"></script>
+    <link rel="stylesheet" href="/css/site.css?v=46">
+    <script defer src="/js/lang.js?v=46"></script>
     <script defer src="/js/alpine.min.js"></script>
 </head>
 <body>
@@ -140,6 +140,15 @@
                             href="/privacy-policy.html"
                             data-es="Política de privacidad"
                             class="py-2.5 text-[15px] text-muted transition-colors hover:text-ink">Privacy policy</a>
+                        <a
+                            href="/terms-of-use.html"
+                            data-es="Condiciones de uso"
+                            aria-current="page"
+                            class="py-2.5 text-[15px] text-ink">Terms of use</a>
+                        <a
+                            href="/data-processing-agreement.html"
+                            data-es="Encargo del tratamiento"
+                            class="py-2.5 text-[15px] text-muted transition-colors hover:text-ink">Data processing</a>
                     </nav>
                     <button
                         x-on:click="lang = lang === 'en' ? 'es' : 'en'; setLang(lang)"
@@ -165,62 +174,90 @@
             class="max-w-2xl mx-auto px-10 pb-28 pt-20 text-[16px] leading-[1.7] text-body max-md:px-5 max-md:pb-18 max-md:pt-12">
             <div data-lang="en">
                 <h1 class="h2 mb-3">Terms of use</h1>
-                <p class="mb-2 text-[14.5px] text-muted-2">Effective 17 September 2026</p>
+                <p class="mb-2 text-[14.5px] text-muted-2">Effective 4 December 2026 &middot; Version 2026-12-04</p>
+                <!-- Before signup opens: name the legal party here (registered name, NIF and registered address) -->
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">These terms</h2>
-                <p class="mb-4">These terms govern your use of this website, sonco.ai, which is operated by sonco. By using the site you accept them. If you do not, please do not use the site. Questions go to <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
-                <p class="mb-4">Use of the Sonco platform itself is governed by a separate agreement between Sonco and each agency. Nothing on this website forms part of that agreement.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">What the site is for</h2>
-                <p class="mb-4">The site describes the Sonco platform and lets you get in touch with us. Everything on it is provided for general information. We work to keep it accurate and current, but it may contain errors or be out of date, and we may change or remove any part of it without notice.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Pricing</h2>
-                <p class="mb-4">Prices shown on this site are indicative, are stated in euros and exclude VAT. They may change at any time. The price that applies to you is the one in the agreement you sign, not the one on this page.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Ownership</h2>
-                <p class="mb-4">The Sonco name, logo and mark, and the text, design, screenshots and code of this site, belong to sonco. You may view the site and print pages for your own reference. You may not copy, adapt, redistribute or use any of it commercially without our written permission.</p>
-                <p class="mb-4">The names and logos of property portals shown on this site are the trademarks of their respective owners. They appear to indicate the portals Sonco can publish to, and imply no endorsement by those companies.</p>
+                <p class="mb-4">These terms govern this website, sonco.ai, and the Sonco platform: the estate-agency software at app.sonco.ai and at each agency’s own address. They are an agreement between Sonco (“we”) and the agency that signs up (“you”). Whoever signs up confirms they may bind the agency. Signing up means accepting these terms and our <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">data processing agreement</a>, which forms part of them. Questions go to <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">Sonco is for businesses. These terms are not for consumers.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Your account</h2>
+                <p class="mb-4">There are no passwords: everyone signs in with a one-time code sent to their email address, so keep those mailboxes secure. Each person who works for you is a user of their own, and one sign-in may not be shared. A user can be signed in on three browsers at once; signing in on a fourth signs out the one used least recently. You are responsible for whom you invite and for what your users do.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Plans and prices</h2>
+                <ul class="mb-4 space-y-1.5 ps-5 list-disc">
+                    <li><strong class="font-medium text-ink">Free</strong> holds one user and one office, with every feature, for as long as you use it.</li>
+                    <li><strong class="font-medium text-ink">Paid plans</strong> hold more users and offices. Their prices are on sonco.ai and on your Billing page, in euros plus IVA, charged monthly or yearly in advance through Stripe.</li>
+                    <li>A paid plan starts with a free trial. The card is taken when you sign up and first charged when the trial ends.</li>
+                    <li>Moving to another plan or period is charged or credited pro rata at once.</li>
+                    <li>We may change prices with 30 days’ notice by email; a new price applies from your next renewal. Fees already paid are not refunded, except where the law requires.</li>
+                </ul>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cancelling, and payments that fail</h2>
+                <p class="mb-4">You can cancel from your Billing page at any time; a paid plan runs to the end of the period paid for. Your agency then moves to Free if it fits Free (one user, one office), and otherwise closes. If a payment fails, Stripe tries again for a short while; if it still fails, your agency closes the same way until it is paid.</p>
+                <p class="mb-4">A closed agency keeps its data, and its admins can still sign in, pay and download its backups. A Free agency that nobody uses for six months is archived, after an email two weeks before.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Your data</h2>
+                <p class="mb-4">What you put into Sonco is yours. We process it only to provide the service, as the <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">data processing agreement</a> sets out. Your admins can download a full copy at any time from the Backups page. If your agency stays closed for 90 days, or you ask us to, we delete its data; the backups follow within seven days.</p>
+                <p class="mb-4">You need a lawful basis for the personal data you put into Sonco, and you are responsible for what you publish on your website and send to portals.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Acceptable use</h2>
-                <p class="mb-4">You may not use the site in any way that breaks the law, that damages or interferes with it, or that attempts to gain access to any part of it or its underlying systems that is not intentionally made public. Automated scraping of the site is not permitted.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Links to other sites</h2>
-                <p class="mb-4">Where the site links to other websites, we do not control those sites and are not responsible for their content or their handling of your data.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">No warranty, and limits on liability</h2>
-                <p class="mb-4">The site is provided as it is, without any warranty that it will be available, error-free or fit for a particular purpose. To the extent the law allows, Sonco is not liable for any loss arising from your use of the site or your reliance on anything in it. Nothing in these terms excludes liability that cannot be excluded by law.</p>
+                <p class="mb-4">Do not use Sonco to break the law, to email people who have not agreed to hear from you, to store material you have no right to, or to probe, overload or get around the limits of the service.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Services run by others</h2>
+                <p class="mb-4">Portals, Stripe, map data and the AI models Sonco uses are run by other companies, under their own rules. Whether a portal shows a listing is the portal’s decision. The AI features are optional and can be switched off in Settings. What they produce is a draft or a suggestion: check it before you rely on it or publish it.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Availability and changes to the service</h2>
+                <p class="mb-4">We work to keep Sonco available and your data safe, but we cannot promise it will never be interrupted; planned maintenance is announced in the app. We improve Sonco continually and may change features. We will give 30 days’ notice before removing anything your plan depends on.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Suspension and ending</h2>
+                <p class="mb-4">We may suspend an agency that seriously breaches these terms, or whose use puts the service or other people at risk, and we will tell its admins why. You may end the agreement by cancelling and asking us to close your agency. We may end it with 30 days’ notice, or at once for a serious breach.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Liability</h2>
+                <p class="mb-4">We provide Sonco with reasonable skill and care. Our total liability to you in any twelve months is limited to the fees you paid us in those twelve months, which on Free is nothing. Neither of us is liable for indirect loss, or for lost profit or business. These limits do not apply where the law does not allow them, such as for fraud or gross negligence.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">This website</h2>
+                <p class="mb-4">sonco.ai describes Sonco and is for information. Its text, design, name and mark belong to Sonco. The portals’ names and logos belong to their owners and imply no endorsement. Do not scrape the site or interfere with it.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Changes to these terms</h2>
+                <p class="mb-4">We may update these terms. We will email your admins 30 days before a change that affects you takes effect, and you may cancel before then. The version you accepted is recorded when you sign up.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Governing law</h2>
-                <p class="mb-4">These terms are governed by the laws of Spain. Any dispute concerning them is subject to the courts of Spain, without prejudice to any rights you have as a consumer to bring proceedings where you live.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Changes</h2>
-                <p class="mb-4">We may revise these terms by publishing a new version here with a new effective date. Your continued use of the site after that date means you accept the revised terms.</p>
+                <p class="mb-4">These terms are governed by Spanish law, and the courts of Spain decide any dispute about them.</p>
             </div>
             <div hidden data-lang="es">
                 <h1 class="h2 mb-3">Condiciones de uso</h1>
-                <p class="mb-2 text-[14.5px] text-muted-2">En vigor desde el 17 de septiembre de 2026</p>
+                <p class="mb-2 text-[14.5px] text-muted-2">En vigor desde el 4 de diciembre de 2026 &middot; Versión 2026-12-04</p>
+                <!-- Before signup opens: name the legal party here (registered name, NIF and registered address) -->
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Estas condiciones</h2>
-                <p class="mb-4">Estas condiciones regulan el uso de este sitio web, sonco.ai, gestionado por sonco. Al usar el sitio las aceptas. Si no las aceptas, te pedimos que no lo uses. Las preguntas pueden dirigirse a <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
-                <p class="mb-4">El uso de la propia plataforma Sonco se rige por un contrato independiente entre Sonco y cada agencia. Nada de lo que aparece en este sitio web forma parte de ese contrato.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Para qué sirve el sitio</h2>
-                <p class="mb-4">El sitio describe la plataforma Sonco y te permite ponerte en contacto con nosotros. Todo su contenido se ofrece a título informativo. Procuramos que sea exacto y esté actualizado, pero puede contener errores o no estar al día, y podemos modificar o retirar cualquier parte sin previo aviso.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Precios</h2>
-                <p class="mb-4">Los precios que aparecen en este sitio son orientativos, se expresan en euros y no incluyen el IVA. Pueden cambiar en cualquier momento. El precio que se te aplica es el del contrato que firmes, no el de esta página.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Propiedad</h2>
-                <p class="mb-4">El nombre, el logotipo y la marca Sonco, así como los textos, el diseño, las capturas de pantalla y el código de este sitio, pertenecen a sonco. Puedes ver el sitio e imprimir páginas para tu propia consulta. No puedes copiar, adaptar, redistribuir ni usar comercialmente nada de ello sin nuestro permiso por escrito.</p>
-                <p class="mb-4">Los nombres y logotipos de los portales inmobiliarios que aparecen en este sitio son marcas de sus respectivos titulares. Aparecen para indicar los portales en los que Sonco puede publicar y no implican ningún respaldo por parte de esas empresas.</p>
+                <p class="mb-4">Estas condiciones rigen este sitio web, sonco.ai, y la plataforma Sonco: el software para inmobiliarias en app.sonco.ai y en la dirección propia de cada agencia. Son un acuerdo entre Sonco («nosotros») y la agencia que se registra («tú»). Quien registra la agencia confirma que puede obligarla. Registrarte supone aceptar estas condiciones y nuestro <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">acuerdo de encargo del tratamiento</a>, que forma parte de ellas. Escríbenos con cualquier duda a <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">Sonco es para empresas. Estas condiciones no se dirigen a consumidores.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Tu cuenta</h2>
+                <p class="mb-4">No hay contraseñas: cada persona entra con un código de un solo uso que recibe por correo, así que protege esos buzones. Cada persona que trabaja para ti es un usuario propio, y un acceso no se comparte. Un usuario puede tener la sesión abierta en tres navegadores a la vez; entrar en un cuarto cierra la del que lleva más tiempo sin usarse. Tú respondes de a quién invitas y de lo que hacen tus usuarios.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Planes y precios</h2>
+                <ul class="mb-4 space-y-1.5 ps-5 list-disc">
+                    <li><strong class="font-medium text-ink">Gratis</strong> incluye un usuario y una oficina, con todas las funciones, mientras lo uses.</li>
+                    <li><strong class="font-medium text-ink">Los planes de pago</strong> incluyen más usuarios y oficinas. Sus precios están en sonco.ai y en tu página de Facturación, en euros más IVA, y se cobran por adelantado, cada mes o cada año, a través de Stripe.</li>
+                    <li>Un plan de pago empieza con una prueba gratuita. La tarjeta se pide al registrarte y el primer cargo llega al terminar la prueba.</li>
+                    <li>Cambiar de plan o de periodo se cobra o se abona a prorrata en el momento.</li>
+                    <li>Podemos cambiar los precios avisando por correo con 30 días; el precio nuevo se aplica desde tu siguiente renovación. Lo ya pagado no se reembolsa, salvo que la ley lo exija.</li>
+                </ul>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Bajas y pagos fallidos</h2>
+                <p class="mb-4">Puedes darte de baja cuando quieras desde Facturación; un plan de pago sigue hasta el final del periodo pagado. Después tu agencia pasa a Gratis si cabe en él (un usuario, una oficina) y, si no, se cierra. Si un pago falla, Stripe vuelve a intentarlo durante un tiempo breve; si sigue fallando, tu agencia se cierra igual hasta que se pague.</p>
+                <p class="mb-4">Una agencia cerrada conserva sus datos, y sus administradores pueden seguir entrando, pagar y descargar sus copias de seguridad. Una agencia en Gratis que nadie usa durante seis meses se archiva, con un correo de aviso dos semanas antes.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Tus datos</h2>
+                <p class="mb-4">Lo que introduces en Sonco es tuyo. Lo tratamos solo para prestar el servicio, según el <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">acuerdo de encargo del tratamiento</a>. Tus administradores pueden descargar una copia completa cuando quieran desde la página de Copias de seguridad. Si tu agencia sigue cerrada 90 días, o nos lo pides, borramos sus datos; las copias de seguridad desaparecen en los siete días siguientes.</p>
+                <p class="mb-4">Necesitas una base legal para los datos personales que introduces en Sonco, y respondes de lo que publicas en tu web y envías a los portales.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Uso aceptable</h2>
-                <p class="mb-4">No puedes usar el sitio de ninguna forma que infrinja la ley, que lo dañe o interfiera en su funcionamiento, o que intente acceder a cualquier parte de él o de sus sistemas subyacentes que no se haya hecho pública de forma intencionada. No se permite la extracción automatizada de datos del sitio.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Enlaces a otros sitios</h2>
-                <p class="mb-4">Cuando el sitio enlaza a otros sitios web, no controlamos esos sitios y no somos responsables de su contenido ni de cómo tratan tus datos.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Sin garantía y límites de responsabilidad</h2>
-                <p class="mb-4">El sitio se ofrece tal cual, sin garantía de que esté disponible, libre de errores o sea adecuado para un fin concreto. En la medida en que la ley lo permita, Sonco no es responsable de ninguna pérdida derivada del uso del sitio o de la confianza depositada en su contenido. Nada de lo dispuesto en estas condiciones excluye la responsabilidad que no pueda excluirse por ley.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Legislación aplicable</h2>
-                <p class="mb-4">Estas condiciones se rigen por la legislación española. Cualquier controversia relativa a ellas se somete a los tribunales de España, sin perjuicio de los derechos que te correspondan como consumidor a presentar una acción en tu lugar de residencia.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cambios</h2>
-                <p class="mb-4">Podemos modificar estas condiciones publicando aquí una nueva versión con una nueva fecha de entrada en vigor. Si sigues usando el sitio después de esa fecha, aceptas las condiciones modificadas.</p>
+                <p class="mb-4">No uses Sonco para incumplir la ley, para escribir a personas que no han aceptado recibir tus correos, para guardar material sobre el que no tienes derechos, ni para sondear, sobrecargar o saltarte los límites del servicio.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Servicios de terceros</h2>
+                <p class="mb-4">Los portales, Stripe, los datos de mapas y los modelos de IA que usa Sonco los gestionan otras empresas, con sus propias normas. Que un portal muestre un anuncio lo decide el portal. Las funciones de IA son opcionales y se desactivan en Ajustes. Lo que producen es un borrador o una sugerencia: revísalo antes de confiar en ello o publicarlo.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Disponibilidad y cambios en el servicio</h2>
+                <p class="mb-4">Trabajamos para que Sonco esté disponible y tus datos seguros, pero no podemos prometer que nunca se interrumpa; el mantenimiento previsto se anuncia en la aplicación. Mejoramos Sonco continuamente y podemos cambiar funciones. Avisaremos con 30 días antes de retirar algo de lo que dependa tu plan.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Suspensión y fin</h2>
+                <p class="mb-4">Podemos suspender una agencia que incumpla gravemente estas condiciones, o cuyo uso ponga en riesgo el servicio o a otras personas, y diremos a sus administradores por qué. Puedes terminar el acuerdo dándote de baja y pidiéndonos que cerremos tu agencia. Nosotros podemos terminarlo avisando con 30 días, o en el acto ante un incumplimiento grave.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Responsabilidad</h2>
+                <p class="mb-4">Prestamos Sonco con diligencia razonable. Nuestra responsabilidad total ante ti en cualquier periodo de doce meses se limita a lo que nos pagaste en esos doce meses, que en Gratis es nada. Ninguno de los dos responde de daños indirectos ni de lucro cesante o pérdida de negocio. Estos límites no se aplican donde la ley no los permite, como en caso de dolo o culpa grave.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Este sitio web</h2>
+                <p class="mb-4">sonco.ai describe Sonco y tiene fines informativos. Sus textos, diseño, nombre y marca son de Sonco. Los nombres y logotipos de los portales son de sus titulares y no implican respaldo. No extraigas contenido del sitio de forma automatizada ni interfieras en él.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cambios en estas condiciones</h2>
+                <p class="mb-4">Podemos actualizar estas condiciones. Avisaremos por correo a tus administradores 30 días antes de que entre en vigor un cambio que te afecte, y puedes darte de baja antes. La versión que aceptaste queda registrada al registrarte.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Ley aplicable</h2>
+                <p class="mb-4">Estas condiciones se rigen por la ley española, y cualquier disputa sobre ellas corresponde a los tribunales de España.</p>
             </div>
         </main>
 
         <footer class="px-5 py-10 md:px-10">
             <div
-                class="grid max-w-350 gap-6 mx-auto text-center text-[13px] md:grid-cols-3 md:items-center">
-                <div class="flex items-center justify-center gap-2 text-muted-2 md:justify-start">
+                class="grid max-w-350 gap-6 mx-auto text-center text-[13px] xl:grid-cols-3 xl:items-center">
+                <div class="flex items-center justify-center gap-2 text-muted-2 xl:justify-start">
                     <svg
                         viewBox="0 0 1024 904"
                         fill="currentColor"
@@ -248,15 +285,19 @@
                 </nav>
                 <nav
                     aria-label="Legal"
-                    class="flex flex-wrap justify-center gap-x-7 gap-y-1 md:justify-end">
+                    class="flex flex-wrap justify-center gap-x-7 gap-y-1 xl:justify-end">
                     <a
                         href="/privacy-policy.html"
-                        data-es="Política de privacidad"
-                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Privacy policy</a>
+                        data-es="Privacidad"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Privacy</a>
                     <a
                         href="/terms-of-use.html"
-                        data-es="Condiciones de uso"
-                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Terms of use</a>
+                        data-es="Condiciones"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Terms</a>
+                    <a
+                        href="/data-processing-agreement.html"
+                        data-es="Encargo del tratamiento"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Data processing</a>
                 </nav>
             </div>
         </footer>

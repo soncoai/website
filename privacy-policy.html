@@ -29,8 +29,8 @@
         as="font"
         type="font/woff2"
         crossorigin>
-    <link rel="stylesheet" href="/css/site.css?v=45">
-    <script defer src="/js/lang.js?v=45"></script>
+    <link rel="stylesheet" href="/css/site.css?v=46">
+    <script defer src="/js/lang.js?v=46"></script>
     <script defer src="/js/alpine.min.js"></script>
 </head>
 <body>
@@ -137,9 +137,18 @@
                             data-es="Inicio"
                             class="py-2.5 text-[15px] text-muted transition-colors hover:text-ink">Home</a>
                         <a
+                            href="/privacy-policy.html"
+                            data-es="Política de privacidad"
+                            aria-current="page"
+                            class="py-2.5 text-[15px] text-ink">Privacy policy</a>
+                        <a
                             href="/terms-of-use.html"
                             data-es="Condiciones de uso"
                             class="py-2.5 text-[15px] text-muted transition-colors hover:text-ink">Terms of use</a>
+                        <a
+                            href="/data-processing-agreement.html"
+                            data-es="Encargo del tratamiento"
+                            class="py-2.5 text-[15px] text-muted transition-colors hover:text-ink">Data processing</a>
                     </nav>
                     <button
                         x-on:click="lang = lang === 'en' ? 'es' : 'en'; setLang(lang)"
@@ -165,84 +174,92 @@
             class="max-w-2xl mx-auto px-10 pb-28 pt-20 text-[16px] leading-[1.7] text-body max-md:px-5 max-md:pb-18 max-md:pt-12">
             <div data-lang="en">
                 <h1 class="h2 mb-3">Privacy policy</h1>
-                <p class="mb-2 text-[14.5px] text-muted-2">Effective 17 September 2026</p>
+                <p class="mb-2 text-[14.5px] text-muted-2">Effective 4 December 2026</p>
+                <!-- Before signup opens: name the legal party here (registered name, NIF and registered address) -->
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Who we are</h2>
-                <p class="mb-4">Sonco operates this website, sonco.ai, and the Sonco platform for estate agencies. This policy covers the website only. How the platform handles the data an agency puts into it is set out in the agreement each agency signs with us. Questions about either go to <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">Sonco runs this website, sonco.ai, and the Sonco platform for estate agencies. This policy covers the personal data we decide about: visitors to this site, people who contact us, and the people who sign up for Sonco and use it. Questions go to <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">The data an agency keeps in Sonco, such as its contacts, enquiries and its own website’s visitors, belongs to the agency. We process it only on the agency’s behalf, under our <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">data processing agreement</a>, and the agency’s own privacy notice covers it.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">What we collect, and why</h2>
-                <p class="mb-4">This site has no accounts, no analytics and no advertising. We collect personal data in two situations:</p>
                 <ul class="mb-4 space-y-1.5 ps-5 list-disc">
-                    <li><strong class="font-medium text-ink">When you contact us.</strong> If you request a demo or email us, we receive what you send: typically your name, email address, agency and message. We use it to reply and to arrange the demo you asked for. The legal basis is our legitimate interest in answering you, and, where you go on to become a customer, the steps needed before entering into a contract.</li>
-                    <li><strong class="font-medium text-ink">When your browser requests a page.</strong> Our hosting provider records the technical details of each request, such as your IP address, browser type and the page requested, in server logs used to keep the site secure and available. The legal basis is our legitimate interest in running a secure service.</li>
+                    <li><strong class="font-medium text-ink">Visiting this site.</strong> There are no accounts, analytics or advertising here. Cloudflare, which serves the site, logs each request (IP address, browser, page) to keep it secure. Legal basis: our legitimate interest in a secure site.</li>
+                    <li><strong class="font-medium text-ink">Contacting us.</strong> Your name, email address, agency and message, to answer you. Legal basis: our legitimate interest in replying, and the steps before a contract if you become a customer.</li>
+                    <li><strong class="font-medium text-ink">Signing up.</strong> Your email address, proven with a code; your name; your agency’s name and its address on Sonco; the plan you chose; the language you signed up in; the version of the terms you accepted; and, if you give it, the address of the property feed your old system sends portals. Legal basis: the contract.</li>
+                    <li><strong class="font-medium text-ink">Using Sonco.</strong> For each user: name, email address, role and offices, a photo if they add one, and the browsers they are signed in on (the browser, the system and when it was last used, never an IP address or location). An IP address is used only briefly, to limit how often sign-in codes can be requested, and is not kept with the account. Changes to an agency’s records are kept in its activity log, which its admins can see. Legal basis: the contract, and our legitimate interest in keeping accounts secure.</li>
+                    <li><strong class="font-medium text-ink">Paying.</strong> Card details go to Stripe and never reach us. We keep the subscription, its status and its invoices, which carry the business’s tax number and address. Legal basis: the contract, and our legal duty to keep invoices.</li>
+                    <li><strong class="font-medium text-ink">Email from us.</strong> Sign-in codes, a note when a new browser signs in, the notifications you choose, notices about your trial and billing, and notice of changes to these documents. We send no marketing unless you ask for it.</li>
                 </ul>
-                <p class="mb-4">We do not sell personal data and we do not use it for profiling or automated decisions.</p>
+                <p class="mb-4">We do not sell personal data, and we do not use it for profiling or automated decisions.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cookies</h2>
-                <p class="mb-4">This site sets no cookies. If you choose a language, that choice is kept in your browser's local storage under the key <code
-                    class="px-1.5 py-0.5 text-[14px] text-ink bg-surface rounded">sonco-lang</code>. It stays on your device, is never sent to us, and you can clear it through your browser at any time.</p>
+                <p class="mb-4">This site sets no cookies. If you choose a language, that choice is kept in your browser’s local storage under the key sonco-lang; it stays on your device. The Sonco app sets one cookie, which keeps you signed in. It is necessary for the service, so it needs no consent.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Who else sees it</h2>
-                <p class="mb-4">The site is served by Cloudflare, which processes request logs on our behalf. Email you send us is handled by our email provider. Both act as processors under a data-processing agreement and only on our instructions. Where data leaves the European Economic Area, the transfer is covered by the European Commission's standard contractual clauses.</p>
-                <p class="mb-4">We disclose personal data beyond that only where the law requires it.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">How long we keep it</h2>
-                <p class="mb-4">Messages and demo requests are kept while the conversation is live and for up to twelve months after our last exchange, unless you become a customer, in which case they form part of your customer record. Server logs are retained for a short period, measured in days, for security purposes.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Your rights</h2>
-                <p class="mb-4">Under the General Data Protection Regulation you may ask us to:</p>
                 <ul class="mb-4 space-y-1.5 ps-5 list-disc">
-                    <li>tell you what personal data we hold about you and give you a copy,</li>
-                    <li>correct data that is wrong or incomplete,</li>
-                    <li>delete your data,</li>
-                    <li>restrict how we use it, or object to our using it,</li>
-                    <li>hand it over in a portable format.</li>
+                    <li><strong class="font-medium text-ink">Cloudflare</strong> serves this site.</li>
+                    <li><strong class="font-medium text-ink">Hetzner</strong> hosts Sonco in Finland and keeps its backups in the EU.</li>
+                    <li><strong class="font-medium text-ink">Resend</strong> delivers the email Sonco sends.</li>
+                    <li><strong class="font-medium text-ink">Stripe</strong> takes payments and issues invoices.</li>
                 </ul>
-                <p class="mb-4">Write to <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a> and we will answer within one month. You also have the right to lodge a complaint with your data-protection authority. In Spain that is the Agencia Española de Protección de Datos, at aepd.es.</p>
+                <p class="mb-4">Each works for us under a data processing agreement; Stripe is also responsible for some payment data in its own right. Resend and Stripe may process data in the United States. Those transfers rely on the EU–US Data Privacy Framework or the European Commission’s standard contractual clauses. Beyond that, we disclose personal data only where the law requires it.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">How long we keep it</h2>
+                <ul class="mb-4 space-y-1.5 ps-5 list-disc">
+                    <li>Messages to us: up to twelve months after our last exchange, unless you become a customer.</li>
+                    <li>Account data: while the agency’s account is open, and up to 90 days after it closes.</li>
+                    <li>Browsers signed out of: 30 days.</li>
+                    <li>Invoices and billing records: as long as Spanish tax and accounting law requires, up to six years.</li>
+                    <li>This site’s request logs: a few days.</li>
+                </ul>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Your rights</h2>
+                <p class="mb-4">Under the General Data Protection Regulation you may ask us to tell you what we hold about you and give you a copy, to correct or delete it, to restrict or object to its use, or to hand it over in a portable format.</p>
+                <p class="mb-4">Write to <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a> and we will answer within one month. You may also complain to your data protection authority; in Spain that is the Agencia Española de Protección de Datos, at aepd.es.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Changes</h2>
-                <p class="mb-4">If this policy changes, the new version is published here with a new effective date. The date at the top is always the version you are reading.</p>
+                <p class="mb-4">If this policy changes, the new version is published here with a new effective date, and customers are emailed about any change that affects them.</p>
             </div>
             <div hidden data-lang="es">
                 <h1 class="h2 mb-3">Política de privacidad</h1>
-                <p class="mb-2 text-[14.5px] text-muted-2">En vigor desde el 17 de septiembre de 2026</p>
+                <p class="mb-2 text-[14.5px] text-muted-2">En vigor desde el 4 de diciembre de 2026</p>
+                <!-- Before signup opens: name the legal party here (registered name, NIF and registered address) -->
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Quiénes somos</h2>
-                <p class="mb-4">Sonco gestiona este sitio web, sonco.ai, y la plataforma Sonco para agencias inmobiliarias. Esta política cubre únicamente el sitio web. Cómo trata la plataforma los datos que una agencia introduce en ella se recoge en el contrato que cada agencia firma con nosotros. Las preguntas sobre cualquiera de los dos pueden dirigirse a <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">Sonco gestiona este sitio web, sonco.ai, y la plataforma Sonco para inmobiliarias. Esta política cubre los datos personales sobre los que decidimos nosotros: los visitantes de este sitio, quienes nos escriben y las personas que se registran en Sonco y lo usan. Escríbenos con cualquier duda a <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a>.</p>
+                <p class="mb-4">Los datos que una agencia guarda en Sonco, como sus contactos, sus consultas o los visitantes de su propia web, son de la agencia. Los tratamos solo por cuenta de la agencia, según nuestro <a href="/data-processing-agreement.html" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">acuerdo de encargo del tratamiento</a>, y los cubre el aviso de privacidad de la propia agencia.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Qué recogemos y por qué</h2>
-                <p class="mb-4">Este sitio no tiene cuentas, ni analítica, ni publicidad. Recogemos datos personales en dos situaciones:</p>
                 <ul class="mb-4 space-y-1.5 ps-5 list-disc">
-                    <li><strong class="font-medium text-ink">Cuando te pones en contacto con nosotros.</strong> Si solicitas una demo o nos escribes, recibimos lo que nos envías: normalmente tu nombre, tu dirección de correo electrónico, tu agencia y tu mensaje. Lo usamos para responderte y organizar la demo que has pedido. La base jurídica es nuestro interés legítimo en responderte y, si llegas a ser cliente, la aplicación de medidas precontractuales.</li>
-                    <li><strong class="font-medium text-ink">Cuando tu navegador solicita una página.</strong> Nuestro proveedor de alojamiento registra los datos técnicos de cada solicitud, como tu dirección IP, el tipo de navegador y la página solicitada, en registros del servidor que se usan para mantener el sitio seguro y disponible. La base jurídica es nuestro interés legítimo en ofrecer un servicio seguro.</li>
+                    <li><strong class="font-medium text-ink">Al visitar este sitio.</strong> Aquí no hay cuentas, analítica ni publicidad. Cloudflare, que sirve el sitio, registra cada petición (dirección IP, navegador, página) para mantenerlo seguro. Base legal: nuestro interés legítimo en un sitio seguro.</li>
+                    <li><strong class="font-medium text-ink">Al escribirnos.</strong> Tu nombre, correo electrónico, agencia y mensaje, para contestarte. Base legal: nuestro interés legítimo en responderte y, si te haces cliente, los pasos previos al contrato.</li>
+                    <li><strong class="font-medium text-ink">Al registrarte.</strong> Tu correo electrónico, comprobado con un código; tu nombre; el nombre de tu agencia y su dirección en Sonco; el plan que elegiste; el idioma en que te registraste; la versión de las condiciones que aceptaste y, si nos la das, la dirección del feed de inmuebles que tu sistema anterior envía a los portales. Base legal: el contrato.</li>
+                    <li><strong class="font-medium text-ink">Al usar Sonco.</strong> De cada usuario: nombre, correo electrónico, rol y oficinas, una foto si la añade, y los navegadores en que tiene la sesión abierta (el navegador, el sistema y cuándo se usó por última vez, nunca una dirección IP ni una ubicación). La dirección IP se usa solo un momento, para limitar cuántos códigos de acceso se pueden pedir, y no se guarda con la cuenta. Los cambios en los registros de una agencia quedan en su historial de actividad, que ven sus administradores. Base legal: el contrato y nuestro interés legítimo en mantener seguras las cuentas.</li>
+                    <li><strong class="font-medium text-ink">Al pagar.</strong> Los datos de la tarjeta van a Stripe y nunca nos llegan. Guardamos la suscripción, su estado y sus facturas, que llevan el NIF y la dirección de la empresa. Base legal: el contrato y nuestra obligación legal de conservar las facturas.</li>
+                    <li><strong class="font-medium text-ink">Los correos que te enviamos.</strong> Códigos de acceso, un aviso cuando entra un navegador nuevo, las notificaciones que elijas, avisos sobre tu prueba y tu facturación, y avisos de cambios en estos documentos. No enviamos publicidad salvo que la pidas.</li>
                 </ul>
-                <p class="mb-4">No vendemos datos personales ni los usamos para elaborar perfiles ni para tomar decisiones automatizadas.</p>
+                <p class="mb-4">No vendemos datos personales ni los usamos para elaborar perfiles o tomar decisiones automatizadas.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cookies</h2>
-                <p class="mb-4">Este sitio no instala cookies. Si eliges un idioma, esa elección se guarda en el almacenamiento local de tu navegador con la clave <code
-                    class="px-1.5 py-0.5 text-[14px] text-ink bg-surface rounded">sonco-lang</code>. Se queda en tu dispositivo, nunca se nos envía y puedes borrarla desde tu navegador en cualquier momento.</p>
+                <p class="mb-4">Este sitio no usa cookies. Si eliges un idioma, esa elección se guarda en el almacenamiento local de tu navegador con la clave sonco-lang y no sale de tu dispositivo. La aplicación Sonco usa una cookie, la que mantiene tu sesión abierta. Es necesaria para el servicio, así que no requiere consentimiento.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Quién más los ve</h2>
-                <p class="mb-4">El sitio lo sirve Cloudflare, que trata los registros de solicitudes en nuestro nombre. El correo que nos envías lo gestiona nuestro proveedor de correo electrónico. Ambos actúan como encargados del tratamiento en virtud de un contrato de encargo y solo siguiendo nuestras instrucciones. Cuando los datos salen del Espacio Económico Europeo, la transferencia está amparada por las cláusulas contractuales tipo de la Comisión Europea.</p>
-                <p class="mb-4">Fuera de esos casos, solo comunicamos datos personales cuando la ley lo exige.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cuánto tiempo los conservamos</h2>
-                <p class="mb-4">Los mensajes y las solicitudes de demo se conservan mientras la conversación sigue abierta y hasta doce meses después de nuestro último intercambio, salvo que pases a ser cliente, en cuyo caso forman parte de tu ficha de cliente. Los registros del servidor se conservan durante un periodo breve, de días, por motivos de seguridad.</p>
-                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Tus derechos</h2>
-                <p class="mb-4">En virtud del Reglamento General de Protección de Datos puedes pedirnos que:</p>
                 <ul class="mb-4 space-y-1.5 ps-5 list-disc">
-                    <li>te digamos qué datos personales tenemos sobre ti y te demos una copia,</li>
-                    <li>corrijamos los datos incorrectos o incompletos,</li>
-                    <li>suprimamos tus datos,</li>
-                    <li>limitemos su uso, o atendamos tu oposición a que los usemos,</li>
-                    <li>te los entreguemos en un formato portable.</li>
+                    <li><strong class="font-medium text-ink">Cloudflare</strong> sirve este sitio.</li>
+                    <li><strong class="font-medium text-ink">Hetzner</strong> aloja Sonco en Finlandia y guarda sus copias de seguridad en la UE.</li>
+                    <li><strong class="font-medium text-ink">Resend</strong> entrega los correos que envía Sonco.</li>
+                    <li><strong class="font-medium text-ink">Stripe</strong> cobra los pagos y emite las facturas.</li>
                 </ul>
-                <p class="mb-4">Escribe a <a
-                    href="mailto:hello@sonco.ai"
-                    class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a> y te responderemos en el plazo de un mes. También tienes derecho a presentar una reclamación ante la autoridad de protección de datos. En España es la Agencia Española de Protección de Datos, en aepd.es.</p>
+                <p class="mb-4">Cada uno trabaja para nosotros con un acuerdo de encargo del tratamiento; Stripe responde además de algunos datos de pago por cuenta propia. Resend y Stripe pueden tratar datos en Estados Unidos. Esas transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea. Fuera de eso, solo comunicamos datos personales cuando la ley lo exige.</p>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cuánto tiempo los conservamos</h2>
+                <ul class="mb-4 space-y-1.5 ps-5 list-disc">
+                    <li>Mensajes que nos envías: hasta doce meses después de nuestro último intercambio, salvo que te hagas cliente.</li>
+                    <li>Datos de la cuenta: mientras la cuenta de la agencia esté abierta, y hasta 90 días después de cerrarse.</li>
+                    <li>Navegadores en que se cerró la sesión: 30 días.</li>
+                    <li>Facturas y registros de facturación: lo que exija la normativa fiscal y contable española, hasta seis años.</li>
+                    <li>Registros de peticiones de este sitio: unos días.</li>
+                </ul>
+                <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Tus derechos</h2>
+                <p class="mb-4">Según el Reglamento General de Protección de Datos puedes pedirnos que te digamos qué datos tenemos sobre ti y te demos una copia, que los corrijamos o borremos, que limitemos su uso o dejemos de usarlos, o que te los entreguemos en un formato portable.</p>
+                <p class="mb-4">Escríbenos a <a href="mailto:hello@sonco.ai" class="text-ink underline decoration-line underline-offset-2 hover:decoration-ink">hello@sonco.ai</a> y te responderemos en el plazo de un mes. También puedes reclamar ante la autoridad de protección de datos; en España es la Agencia Española de Protección de Datos, en aepd.es.</p>
                 <h2 class="mt-12 mb-3 text-[18px] font-medium text-ink">Cambios</h2>
-                <p class="mb-4">Si esta política cambia, publicaremos aquí la nueva versión con una nueva fecha de entrada en vigor. La fecha de arriba corresponde siempre a la versión que estás leyendo.</p>
+                <p class="mb-4">Si esta política cambia, publicaremos aquí la nueva versión con una nueva fecha de entrada en vigor, y avisaremos por correo a los clientes de cualquier cambio que les afecte.</p>
             </div>
         </main>
 
         <footer class="px-5 py-10 md:px-10">
             <div
-                class="grid max-w-350 gap-6 mx-auto text-center text-[13px] md:grid-cols-3 md:items-center">
-                <div class="flex items-center justify-center gap-2 text-muted-2 md:justify-start">
+                class="grid max-w-350 gap-6 mx-auto text-center text-[13px] xl:grid-cols-3 xl:items-center">
+                <div class="flex items-center justify-center gap-2 text-muted-2 xl:justify-start">
                     <svg
                         viewBox="0 0 1024 904"
                         fill="currentColor"
@@ -270,15 +287,19 @@
                 </nav>
                 <nav
                     aria-label="Legal"
-                    class="flex flex-wrap justify-center gap-x-7 gap-y-1 md:justify-end">
+                    class="flex flex-wrap justify-center gap-x-7 gap-y-1 xl:justify-end">
                     <a
                         href="/privacy-policy.html"
-                        data-es="Política de privacidad"
-                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Privacy policy</a>
+                        data-es="Privacidad"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Privacy</a>
                     <a
                         href="/terms-of-use.html"
-                        data-es="Condiciones de uso"
-                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Terms of use</a>
+                        data-es="Condiciones"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Terms</a>
+                    <a
+                        href="/data-processing-agreement.html"
+                        data-es="Encargo del tratamiento"
+                        class="-my-3 py-3 text-muted-2 transition-colors hover:text-ink">Data processing</a>
                 </nav>
             </div>
         </footer>
