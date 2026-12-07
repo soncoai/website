@@ -11,8 +11,9 @@ index.html           The landing page (Tailwind utility classes)
 thanks.html          Where a question sent through the contact form ends, with or without a script
 privacy-policy.html  Privacy policy
 terms-of-use.html    Terms of use, the same shape
-worker.mjs           The Worker script: POST /contact → email; everything else → assets
+worker.mjs           The Worker script: POST /contact → email; / → the homepage with the visitor's place; everything else → assets
 contact.mjs          The form's validation and the email it becomes, pure, covered by test/
+place.mjs            Where the homepage headline says the visitor is, from their IP, pure, covered by test/
 test/                `npm test` — node:test, no dependencies
 js/lang.js           English/Spanish switching for every page (see Languages)
 js/contact-form.js   The form's checks and in-page submit; without it the form posts normally

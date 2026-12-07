@@ -3,12 +3,14 @@
 	"name": "sonco-website",
 	"compatibility_date": "2026-09-08",
 
-	// Assets are served first; the script handles POST /contact and hands
+	// Assets are served first, except the homepage, which the script reads to
+	// name the visitor's place; it also handles POST /contact and hands
 	// everything else back to ASSETS, so the 404 page still applies.
 	"main": "worker.mjs",
 	"assets": {
 		"directory": "./dist",
 		"binding": "ASSETS",
+		"run_worker_first": ["/"],
 		"html_handling": "auto-trailing-slash",
 		"not_found_handling": "404-page"
 	},

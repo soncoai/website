@@ -1,11 +1,14 @@
-/* POST /contact becomes an email; everything else is a static asset. */
+/* POST /contact becomes an email; the homepage names where the visitor is;
+   everything else is a static asset. */
 
 import { EmailMessage } from "cloudflare:email";
 import { FROM, buildMessage, validate } from "./contact.mjs";
+import { headline, placeFor } from "./place.mjs";
 
 export default {
     async fetch(request, env) {
         const url = new URL(request.url);
+        if (url.pathname === "/") return homepage(request, env);
         if (url.pathname !== "/contact") return env.ASSETS.fetch(request);
         if (request.method !== "POST") {
             return new Response("Method not allowed", { status: 405, headers: { Allow: "POST" } });
@@ -13,6 +16,42 @@ export default {
         return handleContact(request, env, url.origin);
     },
 };
+
+// The markup ships the Spain headline; a visitor somewhere more particular
+// gets that place instead, in both languages so the switcher keeps it
+async function homepage(request, env) {
+    const response = await env.ASSETS.fetch(request);
+    if (!response.ok || !response.body) return response;
+
+    const h = headline(placeFor(request.cf));
+    const rewritten = new HTMLRewriter()
+        .on("title", {
+            element(el) {
+                el.setInnerContent(h.title.en);
+                el.setAttribute("data-es", h.title.es);
+            },
+        })
+        .on('meta[name="description"]', {
+            element(el) {
+                el.setAttribute("content", h.description.en);
+                el.setAttribute("data-es-content", h.description.es);
+            },
+        })
+        .on("h1", {
+            element(el) {
+                el.setInnerContent(h.h1.en, { html: true });
+                el.setAttribute("data-es", h.h1.es);
+            },
+        })
+        .transform(response);
+
+    // The page now differs by visitor: no shared cache may keep one person's
+    // version for the next, and the file's ETag no longer describes it
+    const headers = new Headers(rewritten.headers);
+    headers.set("Cache-Control", "private, no-cache");
+    headers.delete("ETag");
+    return new Response(rewritten.body, { status: rewritten.status, headers });
+}
 
 async function handleContact(request, env, origin) {
     // The page's script gets JSON; a no-script post gets a redirect
