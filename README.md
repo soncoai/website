@@ -11,11 +11,13 @@ index.html           The landing page (Tailwind utility classes)
 thanks.html          Where a question sent through the contact form ends, with or without a script
 privacy-policy.html  Privacy policy
 terms-of-use.html    Terms of use, the same shape
+brand/               The brand page, served at /brand/, and every file it offers
 worker.mjs           The Worker script: POST /contact → email; / → the homepage with the visitor's place; everything else → assets
 contact.mjs          The form's validation and the email it becomes, pure, covered by test/
 place.mjs            Where the homepage headline says the visitor is, from their IP, pure, covered by test/
 test/                `npm test` — node:test, no dependencies
 js/lang.js           English/Spanish switching for every page (see Languages)
+js/copy.js           The brand page's copy buttons
 js/contact-form.js   The form's checks and in-page submit; without it the form posts normally
 js/alpine.min.js     Vendored Alpine, for the header menu, the switcher and the page's toggles
 src/input.css        Tailwind entry — @theme tokens, @font-face, custom @utility gradients
@@ -31,8 +33,8 @@ dist/                Assembled upload directory (generated, gitignored)
 
 ## Cache-busting
 
-`css/site.css`, `js/lang.js` and `js/contact-form.js` are referenced with a
-`?v=N` query, one number shared by all three. Bump it in every page that names
+`css/site.css` and the scripts in `js/` (Alpine apart) are referenced with a
+`?v=N` query, one number shared by all of them. Bump it in every page that names
 them whenever any of them changes, or a returning visitor keeps the old file.
 
 ## Languages
@@ -62,6 +64,16 @@ brand pack if the mark changes, and change every copy together.
 The favicons and app icons are copied in from the brand pack. A new icon or
 manifest file also has to be named in `npm run dist` — see Deploy.
 
+`brand/` holds the logos and social images people download from
+[sonco.ai/brand](https://sonco.ai/brand/). **Their addresses are permanent**:
+they are pasted into email signatures and directories, so replace a file in
+place rather than renaming it. `link-preview.png` is also the `og:image` of the
+homepage. After changing any of them, rebuild the download:
+
+```bash
+cd brand && rm sonco-brand.zip && zip -X sonco-brand.zip *.svg *.png
+```
+
 ## Develop
 
 ```bash
@@ -71,7 +83,8 @@ npm run serve    # serve at http://localhost:8000
 ```
 
 `npm run serve` is enough for markup and styling. `npm test` covers the form's
-validation and the email it builds. To exercise what the Worker actually does —
+validation, the email it builds, and that every link between pages and files
+leads to something that ships. To exercise what the Worker actually does —
 the form, the 404 page, the `_headers` rules — build and run it:
 
 ```bash
