@@ -65,9 +65,6 @@
 
 @layer components {
   /* Type scale */
-  .h1 {
-    @apply text-[56px] font-[560] leading-[1.05] tracking-[-0.033em] max-md:text-[36px] max-md:leading-[1.1];
-  }
   .h2 {
     @apply text-[38px] font-[560] leading-[1.12] tracking-[-0.028em] max-md:text-[28px];
   }

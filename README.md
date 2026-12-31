@@ -8,7 +8,6 @@ a Cloudflare Worker at [sonco.ai](https://sonco.ai).
 ```
 index.html           The landing page (Tailwind utility classes)
 404.html             Not-found page, served by the Worker for unmatched paths
-thanks.html          Where a question sent through the contact form ends, with or without a script
 privacy-policy.html  Privacy policy
 terms-of-use.html    Terms of use, the same shape
 brand/               The brand page, served at /brand/, and every file it offers
@@ -21,7 +20,7 @@ js/copy.js           The brand page's copy buttons
 js/contact-form.js   The form's checks and in-page submit; without it the form posts normally
 js/alpine.min.js     Vendored Alpine, for the header menu, the switcher and the page's toggles
 src/input.css        Tailwind entry — @theme tokens, @font-face, custom @utility gradients
-css/site.css         Built stylesheet (generated — do not edit by hand)
+css/website.css      Built stylesheet (generated — do not edit by hand)
 fonts/               Self-hosted Geist (latin variable subset, woff2)
 images/              Screenshots, portal logos and marks
 favicon.*, icon-*    Favicons and app icons, from the Sonco brand pack
@@ -33,7 +32,7 @@ dist/                Assembled upload directory (generated, gitignored)
 
 ## Cache-busting
 
-`css/site.css` and the scripts in `js/` (Alpine apart) are referenced with a
+`css/website.css` and the scripts in `js/` (Alpine apart) are referenced with a
 `?v=N` query, one number shared by all of them. Bump it in every page that names
 them whenever any of them changes, or a returning visitor keeps the old file.
 
@@ -57,7 +56,7 @@ visitor reads that one line in English.
 ## Brand assets
 
 The mark is the brick, inlined wherever it appears (every page's header and
-footer, the 404 and the thanks page) so it inherits `currentColor`; "Sonco"
+footer, and the 404) so it inherits `currentColor`; "Sonco"
 beside it is set in text, not drawn. Do not hand-edit its path: copy it from the
 brand pack if the mark changes, and change every copy together.
 
@@ -78,7 +77,7 @@ cd brand && rm sonco-brand.zip && zip -X sonco-brand.zip *.svg *.png
 
 ```bash
 npm install
-npm run dev      # rebuild css/site.css on change
+npm run dev      # rebuild css/website.css on change
 npm run serve    # serve at http://localhost:8000
 ```
 

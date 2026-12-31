@@ -42,10 +42,10 @@
             as="font"
             type="font/woff2"
             crossorigin>
-        <link rel="stylesheet" href="/css/site.css?v=48">
-        <script defer src="/js/contact-form.js?v=48"></script>
-        <script defer src="/js/lang.js?v=48"></script>
-        <script defer src="/js/motion.js?v=48"></script>
+        <link rel="stylesheet" href="/css/website.css?v=49">
+        <script defer src="/js/contact-form.js?v=49"></script>
+        <script defer src="/js/lang.js?v=49"></script>
+        <script defer src="/js/motion.js?v=49"></script>
         <script defer src="/js/alpine.min.js"></script>
     </head>
     <body>
@@ -1450,7 +1450,7 @@
                     <p data-reveal
                         data-es="Cuéntanos sobre tu agencia y pregúntanos lo que quieras. Te respondemos en un día laborable, y con gusto te enseñamos Sonco con tus propios inmuebles."
                         class="max-w-lg mx-auto mt-5 text-[17px] leading-[1.6] text-pretty text-white/80">Tell us about your agency and ask us anything. We reply within one working day, and we&rsquo;re happy to show you Sonco with your own listings.</p>
-                    <!-- No script: the browser validates, the Worker redirects to /thanks.html -->
+                    <!-- No script: the browser validates, the Worker redirects to /#sent -->
                     <form data-reveal
                         x-data="contactForm()"
                         x-on:submit.prevent="submit()"
@@ -1568,6 +1568,13 @@
                             class="-mt-1 text-center text-[14px] leading-[1.5] font-medium text-ink">That didn&rsquo;t send. Email us at <a
                                 href="mailto:hello@sonco.ai"
                                 class="underline decoration-line underline-offset-2">hello@sonco.ai</a> instead.</p>
+                        <!-- Without a script, /#sent makes this the :target -->
+                        <p
+                            x-bind:data-sent="sent"
+                            id="sent"
+                            data-es="Gracias. Te responderemos en un día laborable."
+                            role="alert"
+                            class="hidden -mt-1 text-center text-balance text-[13px] leading-[1.5] font-medium text-ink scroll-mt-[60vh] target:block data-sent:block">Thank you. We&rsquo;ll get back to you within one working day.</p>
                         <p
                             data-es='Al enviarlo aceptas nuestra <a href="/privacy-policy.html" class="text-muted underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-muted-2">política de privacidad</a> y nuestras <a href="/terms-of-use.html" class="text-muted underline decoration-line underline-offset-2 transition-colors hover:text-ink hover:decoration-muted-2">condiciones de uso</a>.'
                             class="-mt-1 text-center text-[13px] leading-[1.5] text-muted-2">By sending this you agree to our <a

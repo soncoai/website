@@ -74,7 +74,7 @@ async function handleContact(request, env, origin) {
 
     const result = validate(data);
     if (!result.ok) return answer(400, { ok: false, errors: result.errors }, "/#contact");
-    if (result.spam) return answer(200, { ok: true }, "/thanks.html");
+    if (result.spam) return answer(200, { ok: true }, "/#sent");
 
     if (!env.CONTACT_TO) {
         console.error("CONTACT_TO is not set — see README, Deploy");
@@ -91,5 +91,5 @@ async function handleContact(request, env, origin) {
 
     // The site's only analytics: one log line per request
     console.log(JSON.stringify({ event: "question", agents: result.values.agents, lang: result.values.lang }));
-    return answer(200, { ok: true }, "/thanks.html");
+    return answer(200, { ok: true }, "/#sent");
 }

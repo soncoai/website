@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, statSync } from "node:fs";
 
-const PAGES = ["index.html", "404.html", "thanks.html", "privacy-policy.html", "terms-of-use.html", "data-processing-agreement.html", "brand/index.html"];
+const PAGES = ["index.html", "404.html", "privacy-policy.html", "terms-of-use.html", "data-processing-agreement.html", "brand/index.html"];
 const read = (page) => readFileSync(new URL(`../${page}`, import.meta.url), "utf8");
 const root = new URL("../", import.meta.url);
 
@@ -33,5 +33,14 @@ test("every page with a footer links the brand page from it", () => {
     for (const page of PAGES) {
         const footer = read(page).split("<footer")[1];
         if (footer) assert.ok(footer.includes('href="/brand/"'), page);
+    }
+});
+
+test("a question sent without a script comes back to the form, where its answer is", () => {
+    const sections = [...read("worker.mjs").matchAll(/answer\(\d+, .*, "([^"]+)"\)/g)].map((match) => match[1]);
+    assert.ok(sections.includes("/#sent"));
+    for (const section of sections) {
+        assert.match(section, /^\/#/);
+        assert.ok(read("index.html").includes(`id="${section.slice(2)}"`), `${section} is not on the homepage`);
     }
 });
