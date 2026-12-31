@@ -16,12 +16,13 @@
   --breakpoint-sm: 560px;
   --breakpoint-md: 900px;
 
-  /* Near-neutral greys: one hue and chroma, lightness steps only. On white:
-     ink 15.5:1, body 8.9:1, muted 5.9:1, muted-2 4.5:1 (lightest for small text) */
-  --color-ink: oklch(0.205 0.004 265);
-  --color-ink-hover: oklch(0.32 0.005 265);
+  /* Ink and muted are the brand's Ink and Text, #27272A and #52525C, as on
+     /brand/ and in the app. The rest are near-neutral greys. On white: ink
+     14.9:1, body 10.4:1, muted 7.7:1, muted-2 4.7:1 (lightest for small text) */
+  --color-ink: var(--color-zinc-800);
+  --color-ink-hover: var(--color-zinc-700);
   --color-body: oklch(0.37 0.005 265);
-  --color-muted: oklch(0.5 0.006 265);
+  --color-muted: var(--color-zinc-600);
   --color-muted-2: oklch(0.56 0.006 265);
 
   /* line: a visible border; hairline: a quiet divider; surface: panel fills */
