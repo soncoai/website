@@ -158,15 +158,15 @@ one `<script>` with a site token from the dashboard — and turning it on means
 editing the "What we collect" section of `privacy-policy.html` in the same commit.
 
 `sonco.ai` is attached as a custom domain in `wrangler.jsonc`, which manages its
-DNS record on deploy. Two things are deliberately **not** in the config, because
-they are zone settings rather than Worker settings:
+DNS record on deploy. Two hostnames are deliberately **not** in the config:
 
-- **`www.sonco.ai`** — add a Redirect Rule in the dashboard (Rules → Redirect
-  Rules) sending `www.sonco.ai/*` to `https://sonco.ai/$1`, 301. Attaching www
-  as a second custom domain would serve one page at two hostnames with no
-  canonical to settle which is which.
+- **`www.sonco.ai`** — the zone's `*` record brings it to the app's server, which
+  redirects it here, 301 (`AgencyGate` in the app's repo). Attaching www as a
+  second custom domain would serve one page at two hostnames with no canonical
+  to settle which is which.
 - **`sonnco.com`** — the domain this site was on under GitHub Pages. Redirect it
-  the same way if it should follow, or leave it.
+  with a Redirect Rule in its own zone (Rules → Redirect Rules) if it should
+  follow, or leave it.
 
 ### First-time setup
 

@@ -22,7 +22,7 @@
 		{ "name": "CONTACT" }
 	],
 
-	// Apex only: www redirects here via a Cloudflare rule, to avoid duplicate
+	// Apex only: the app's server redirects www here, to avoid duplicate
 	// content (see README).
 	"routes": [
 		{ "pattern": "sonco.ai", "custom_domain": true }
