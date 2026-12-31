@@ -83,6 +83,18 @@
                     d="M21.5813 6.52159L30.0009 1.84414V0L18.2617 6.52159H21.5813Z"
                     fill="#D80027" />
             </symbol>
+            <symbol
+                id="download"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 4v11"/>
+                <path d="m7 10.5 5 5 5-5"/>
+                <path d="M5 20h14"/>
+            </symbol>
         </svg>
 
         <!-- md (900px): links inline, toggle hidden -->
@@ -193,8 +205,9 @@
                 <div data-enter style="--delay: 180ms"><a
                     href="/brand/sonco-brand.zip"
                     download
-                    data-es="Descargar todo"
-                    class="btn btn-lg">Download everything</a></div>
+                    class="btn btn-lg gap-2 pe-7"><span data-es="Descargar todo">Download everything</span><svg
+                        aria-hidden="true"
+                        class="size-[18px] shrink-0"><use href="#download" /></svg></a></div>
             </section>
 
             <section id="logos" class="px-5 py-16 bg-zinc-75 md:px-10 md:py-24">
@@ -321,8 +334,8 @@
                                 data-es='Neutros a propósito, para que el color lo pongan los inmuebles. La tipografía es <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium para los títulos, Regular para el resto.'
                                 class="text-[17px] leading-[1.6] text-pretty text-muted">Neutral on purpose, so the listings bring the colour. The typeface is <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium for headings, Regular for the rest.</p>
                         </div>
-                        <ul data-reveal class="border-t border-zinc-100">
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 border-b border-zinc-100">
+                        <ul data-reveal class="divide-y divide-zinc-100">
+                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                                 <span
                                     aria-hidden="true"
                                     class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
@@ -347,7 +360,7 @@
                                     </span>
                                 </button>
                             </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 border-b border-zinc-100">
+                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                                 <span
                                     aria-hidden="true"
                                     class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
@@ -372,7 +385,7 @@
                                     </span>
                                 </button>
                             </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 border-b border-zinc-100">
+                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                                 <span
                                     aria-hidden="true"
                                     class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
@@ -397,7 +410,7 @@
                                     </span>
                                 </button>
                             </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 border-b border-zinc-100">
+                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                                 <span
                                     aria-hidden="true"
                                     class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
@@ -422,7 +435,7 @@
                                     </span>
                                 </button>
                             </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 border-b border-zinc-100">
+                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                                 <span
                                     aria-hidden="true"
                                     class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
@@ -461,8 +474,8 @@
                                 data-es='Tres versiones, para un perfil, un directorio o un artículo. Siempre se escribe Sonco, con S mayúscula.'
                                 class="text-[17px] leading-[1.6] text-pretty text-muted">Three lengths, for a profile, a directory or an article. It&rsquo;s always Sonco, with a capital S.</p>
                         </div>
-                        <ul data-reveal class="border-t border-zinc-100">
-                            <li x-data="copyable()" class="py-6 border-b border-zinc-100">
+                        <ul data-reveal class="divide-y divide-zinc-100">
+                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
                                 <div class="flex items-center justify-between gap-6 mb-2">
                                     <h3 data-es="Una línea" class="text-[16.5px] font-medium text-ink">One line</h3>
                                     <button
@@ -483,9 +496,9 @@
                                 <p
                                     x-ref="source"
                                     data-es="La plataforma inmobiliaria para agencias en España."
-                                    class="max-w-prose text-[15.5px] leading-[1.7] text-muted">The real estate platform for agencies in Spain.</p>
+                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">The real estate platform for agencies in Spain.</p>
                             </li>
-                            <li x-data="copyable()" class="py-6 border-b border-zinc-100">
+                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
                                 <div class="flex items-center justify-between gap-6 mb-2">
                                     <h3 data-es="Corta" class="text-[16.5px] font-medium text-ink">Short</h3>
                                     <button
@@ -506,9 +519,9 @@
                                 <p
                                     x-ref="source"
                                     data-es="Sonco reúne en un solo lugar los inmuebles, la publicación en portales, el CRM y la web de la agencia. Creado por un agente inmobiliario local, para agencias en España."
-                                    class="max-w-prose text-[15.5px] leading-[1.7] text-muted">Sonco brings an agency&rsquo;s listings, portal publishing, CRM and website together in one place. Built by a local estate agent, for agencies in Spain.</p>
+                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco brings an agency&rsquo;s listings, portal publishing, CRM and website together in one place. Built by a local estate agent, for agencies in Spain.</p>
                             </li>
-                            <li x-data="copyable()" class="py-6 border-b border-zinc-100">
+                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
                                 <div class="flex items-center justify-between gap-6 mb-2">
                                     <h3 data-es="Completa" class="text-[16.5px] font-medium text-ink">Full</h3>
                                     <button
@@ -529,7 +542,7 @@
                                 <p
                                     x-ref="source"
                                     data-es="Sonco es la plataforma inmobiliaria para agencias en España. Las agencias gestionan sus inmuebles, contactos y operaciones en un solo lugar, publican automáticamente en los principales portales inmobiliarios y tienen una web con sus últimos inmuebles. Funciona en inglés y en español, y la ha creado un agente inmobiliario local, no una empresa de software."
-                                    class="max-w-prose text-[15.5px] leading-[1.7] text-muted">Sonco is the real estate platform for agencies in Spain. Agencies manage their listings, contacts and deals in one place, publish automatically to major property portals, and get a website that shows their latest listings. It works in English and Spanish, and was built by a local estate agent, not a software company.</p>
+                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco is the real estate platform for agencies in Spain. Agencies manage their listings, contacts and deals in one place, publish automatically to major property portals, and get a website that shows their latest listings. It works in English and Spanish, and was built by a local estate agent, not a software company.</p>
                             </li>
                         </ul>
                     </div>
