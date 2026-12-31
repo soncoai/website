@@ -41,10 +41,10 @@
             as="font"
             type="font/woff2"
             crossorigin>
-        <link rel="stylesheet" href="/css/site.css?v=47">
-        <script defer src="/js/copy.js?v=47"></script>
-        <script defer src="/js/lang.js?v=47"></script>
-        <script defer src="/js/motion.js?v=47"></script>
+        <link rel="stylesheet" href="/css/site.css?v=48">
+        <script defer src="/js/copy.js?v=48"></script>
+        <script defer src="/js/lang.js?v=48"></script>
+        <script defer src="/js/motion.js?v=48"></script>
         <script defer src="/js/alpine.min.js"></script>
     </head>
     <body>
@@ -326,226 +326,217 @@
             </section>
 
             <section id="colours" class="px-5 py-16 md:px-10 md:py-24">
-                <div class="max-w-290 mx-auto">
-                    <div class="grid gap-10 md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
-                        <div data-reveal class="space-y-3">
-                            <h2 data-es="Colores" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Colours</h2>
-                            <p
-                                data-es='Neutros a propósito, para que el color lo pongan los inmuebles. La tipografía es <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium para los títulos, Regular para el resto.'
-                                class="text-[17px] leading-[1.6] text-pretty text-muted">Neutral on purpose, so the listings bring the colour. The typeface is <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium for headings, Regular for the rest.</p>
-                        </div>
-                        <ul data-reveal class="divide-y divide-zinc-100">
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
-                                <span
-                                    aria-hidden="true"
-                                    class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
-                                    style="background:#000000"></span>
-                                <div class="min-w-0 flex-1">
-                                    <h3 data-es="Negro" class="text-[15.5px] font-medium text-ink">Black</h3>
-                                    <p data-es="El logotipo sobre claro" class="text-[15px] text-muted">The logo on light</p>
-                                </div>
-                                <span x-ref="source" hidden>#000000</span>
-                                <button
-                                    x-on:click="copy()"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'">#000000</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
-                                <span
-                                    aria-hidden="true"
-                                    class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
-                                    style="background:#FFFFFF"></span>
-                                <div class="min-w-0 flex-1">
-                                    <h3 data-es="Blanco" class="text-[15.5px] font-medium text-ink">White</h3>
-                                    <p data-es="El logotipo sobre oscuro, y tarjetas" class="text-[15px] text-muted">The logo on dark, and cards</p>
-                                </div>
-                                <span x-ref="source" hidden>#FFFFFF</span>
-                                <button
-                                    x-on:click="copy()"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'">#FFFFFF</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
-                                <span
-                                    aria-hidden="true"
-                                    class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
-                                    style="background:#27272A"></span>
-                                <div class="min-w-0 flex-1">
-                                    <h3 data-es="Tinta" class="text-[15.5px] font-medium text-ink">Ink</h3>
-                                    <p data-es="Títulos y botones" class="text-[15px] text-muted">Headings and buttons</p>
-                                </div>
-                                <span x-ref="source" hidden>#27272A</span>
-                                <button
-                                    x-on:click="copy()"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'">#27272A</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
-                                <span
-                                    aria-hidden="true"
-                                    class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
-                                    style="background:#52525C"></span>
-                                <div class="min-w-0 flex-1">
-                                    <h3 data-es="Texto" class="text-[15.5px] font-medium text-ink">Text</h3>
-                                    <p data-es="Texto corrido" class="text-[15px] text-muted">Body text</p>
-                                </div>
-                                <span x-ref="source" hidden>#52525C</span>
-                                <button
-                                    x-on:click="copy()"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'">#52525C</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </li>
-                            <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
-                                <span
-                                    aria-hidden="true"
-                                    class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
-                                    style="background:#F7F7F7"></span>
-                                <div class="min-w-0 flex-1">
-                                    <h3 data-es="Fondo" class="text-[15.5px] font-medium text-ink">Ground</h3>
-                                    <p data-es="Fondos de página" class="text-[15px] text-muted">Page backgrounds</p>
-                                </div>
-                                <span x-ref="source" hidden>#F7F7F7</span>
-                                <button
-                                    x-on:click="copy()"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'">#F7F7F7</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </li>
-                        </ul>
+                <div class="grid max-w-290 gap-10 mx-auto md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
+                    <div data-reveal class="space-y-3">
+                        <h2 data-es="Colores" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Colours</h2>
+                        <p
+                            data-es='Neutros a propósito, para que el color lo pongan los inmuebles. La tipografía es <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium para los títulos, Regular para el resto.'
+                            class="text-[17px] leading-[1.6] text-pretty text-muted">Neutral on purpose, so the listings bring the colour. The typeface is <a href="https://vercel.com/font" class="underline decoration-line underline-offset-3">Geist</a>: Medium for headings, Regular for the rest.</p>
                     </div>
+                    <ul data-reveal class="divide-y divide-zinc-100">
+                        <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
+                            <span
+                                aria-hidden="true"
+                                class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
+                                style="background:#000000"></span>
+                            <div class="min-w-0 flex-1">
+                                <h3 data-es="Negro" class="text-[15.5px] font-medium text-ink">Black</h3>
+                                <p data-es="El logotipo sobre claro" class="text-[15px] text-muted">The logo on light</p>
+                            </div>
+                            <button
+                                x-on:click="copy()"
+                                type="button"
+                                class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
+                                <span class="swap-stack">
+                                    <span x-ref="source" x-bind:data-swap="copied ? 'out-up' : 'in'">#000000</span>
+                                    <span
+                                        x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                        x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                        x-cloak
+                                        role="status"
+                                        data-es="Copiado">Copied</span>
+                                </span>
+                            </button>
+                        </li>
+                        <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
+                            <span
+                                aria-hidden="true"
+                                class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
+                                style="background:#FFFFFF"></span>
+                            <div class="min-w-0 flex-1">
+                                <h3 data-es="Blanco" class="text-[15.5px] font-medium text-ink">White</h3>
+                                <p data-es="El logotipo sobre oscuro, y tarjetas" class="text-[15px] text-muted">The logo on dark, and cards</p>
+                            </div>
+                            <button
+                                x-on:click="copy()"
+                                type="button"
+                                class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
+                                <span class="swap-stack">
+                                    <span x-ref="source" x-bind:data-swap="copied ? 'out-up' : 'in'">#FFFFFF</span>
+                                    <span
+                                        x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                        x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                        x-cloak
+                                        role="status"
+                                        data-es="Copiado">Copied</span>
+                                </span>
+                            </button>
+                        </li>
+                        <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
+                            <span
+                                aria-hidden="true"
+                                class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
+                                style="background:#27272A"></span>
+                            <div class="min-w-0 flex-1">
+                                <h3 data-es="Tinta" class="text-[15.5px] font-medium text-ink">Ink</h3>
+                                <p data-es="Títulos y botones" class="text-[15px] text-muted">Headings and buttons</p>
+                            </div>
+                            <button
+                                x-on:click="copy()"
+                                type="button"
+                                class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
+                                <span class="swap-stack">
+                                    <span x-ref="source" x-bind:data-swap="copied ? 'out-up' : 'in'">#27272A</span>
+                                    <span
+                                        x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                        x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                        x-cloak
+                                        role="status"
+                                        data-es="Copiado">Copied</span>
+                                </span>
+                            </button>
+                        </li>
+                        <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
+                            <span
+                                aria-hidden="true"
+                                class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
+                                style="background:#52525C"></span>
+                            <div class="min-w-0 flex-1">
+                                <h3 data-es="Texto" class="text-[15.5px] font-medium text-ink">Text</h3>
+                                <p data-es="Texto corrido" class="text-[15px] text-muted">Body text</p>
+                            </div>
+                            <button
+                                x-on:click="copy()"
+                                type="button"
+                                class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
+                                <span class="swap-stack">
+                                    <span x-ref="source" x-bind:data-swap="copied ? 'out-up' : 'in'">#52525C</span>
+                                    <span
+                                        x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                        x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                        x-cloak
+                                        role="status"
+                                        data-es="Copiado">Copied</span>
+                                </span>
+                            </button>
+                        </li>
+                        <li x-data="copyable()" class="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
+                            <span
+                                aria-hidden="true"
+                                class="size-11 shrink-0 rounded-lg outline-1 -outline-offset-1 outline-black/10"
+                                style="background:#F7F7F7"></span>
+                            <div class="min-w-0 flex-1">
+                                <h3 data-es="Fondo" class="text-[15.5px] font-medium text-ink">Ground</h3>
+                                <p data-es="Fondos de página" class="text-[15px] text-muted">Page backgrounds</p>
+                            </div>
+                            <button
+                                x-on:click="copy()"
+                                type="button"
+                                class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5 w-24 tabular-nums">
+                                <span class="swap-stack">
+                                    <span x-ref="source" x-bind:data-swap="copied ? 'out-up' : 'in'">#F7F7F7</span>
+                                    <span
+                                        x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                        x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                        x-cloak
+                                        role="status"
+                                        data-es="Copiado">Copied</span>
+                                </span>
+                            </button>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
             <section id="descriptions" class="px-5 py-16 md:px-10 md:py-24">
-                <div class="max-w-290 mx-auto">
-                    <div class="grid gap-10 md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
-                        <div data-reveal class="space-y-3">
-                            <h2 data-es="Descripciones" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Descriptions</h2>
-                            <p
-                                data-es='Tres versiones, para un perfil, un directorio o un artículo. Siempre se escribe Sonco, con S mayúscula.'
-                                class="text-[17px] leading-[1.6] text-pretty text-muted">Three lengths, for a profile, a directory or an article. It&rsquo;s always Sonco, with a capital S.</p>
-                        </div>
-                        <ul data-reveal class="divide-y divide-zinc-100">
-                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
-                                <div class="flex items-center justify-between gap-6 mb-2">
-                                    <h3 data-es="Una línea" class="text-[16.5px] font-medium text-ink">One line</h3>
-                                    <button
-                                        x-on:click="copy()"
-                                        type="button"
-                                        class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
-                                        <span class="swap-stack">
-                                            <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
-                                            <span
-                                                x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                                x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                                x-cloak
-                                                role="status"
-                                                data-es="Copiado">Copied</span>
-                                        </span>
-                                    </button>
-                                </div>
-                                <p
-                                    x-ref="source"
-                                    data-es="La plataforma inmobiliaria para agencias en España."
-                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">The real estate platform for agencies in Spain.</p>
-                            </li>
-                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
-                                <div class="flex items-center justify-between gap-6 mb-2">
-                                    <h3 data-es="Corta" class="text-[16.5px] font-medium text-ink">Short</h3>
-                                    <button
-                                        x-on:click="copy()"
-                                        type="button"
-                                        class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
-                                        <span class="swap-stack">
-                                            <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
-                                            <span
-                                                x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                                x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                                x-cloak
-                                                role="status"
-                                                data-es="Copiado">Copied</span>
-                                        </span>
-                                    </button>
-                                </div>
-                                <p
-                                    x-ref="source"
-                                    data-es="Sonco reúne en un solo lugar los inmuebles, la publicación en portales, el CRM y la web de la agencia. Creado por un agente inmobiliario local, para agencias en España."
-                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco brings an agency&rsquo;s listings, portal publishing, CRM and website together in one place. Built by a local estate agent, for agencies in Spain.</p>
-                            </li>
-                            <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
-                                <div class="flex items-center justify-between gap-6 mb-2">
-                                    <h3 data-es="Completa" class="text-[16.5px] font-medium text-ink">Full</h3>
-                                    <button
-                                        x-on:click="copy()"
-                                        type="button"
-                                        class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
-                                        <span class="swap-stack">
-                                            <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
-                                            <span
-                                                x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                                x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                                x-cloak
-                                                role="status"
-                                                data-es="Copiado">Copied</span>
-                                        </span>
-                                    </button>
-                                </div>
-                                <p
-                                    x-ref="source"
-                                    data-es="Sonco es la plataforma inmobiliaria para agencias en España. Las agencias gestionan sus inmuebles, contactos y operaciones en un solo lugar, publican automáticamente en los principales portales inmobiliarios y tienen una web con sus últimos inmuebles. Funciona en inglés y en español, y la ha creado un agente inmobiliario local, no una empresa de software."
-                                    class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco is the real estate platform for agencies in Spain. Agencies manage their listings, contacts and deals in one place, publish automatically to major property portals, and get a website that shows their latest listings. It works in English and Spanish, and was built by a local estate agent, not a software company.</p>
-                            </li>
-                        </ul>
+                <div class="grid max-w-290 gap-10 mx-auto md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
+                    <div data-reveal class="space-y-3">
+                        <h2 data-es="Descripciones" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Descriptions</h2>
+                        <p
+                            data-es='Tres versiones, para un perfil, un directorio o un artículo. Siempre se escribe Sonco, con S mayúscula.'
+                            class="text-[17px] leading-[1.6] text-pretty text-muted">Three lengths, for a profile, a directory or an article. It&rsquo;s always Sonco, with a capital S.</p>
                     </div>
+                    <ul data-reveal class="divide-y divide-zinc-100">
+                        <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
+                            <div class="flex items-center justify-between gap-6 mb-2">
+                                <h3 data-es="Una línea" class="text-[16.5px] font-medium text-ink">One line</h3>
+                                <button
+                                    x-on:click="copy()"
+                                    type="button"
+                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
+                                    <span class="swap-stack">
+                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
+                                        <span
+                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                            x-cloak
+                                            role="status"
+                                            data-es="Copiado">Copied</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <p
+                                x-ref="source"
+                                data-es="La plataforma inmobiliaria para agencias en España."
+                                class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">The real estate platform for agencies in Spain.</p>
+                        </li>
+                        <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
+                            <div class="flex items-center justify-between gap-6 mb-2">
+                                <h3 data-es="Corta" class="text-[16.5px] font-medium text-ink">Short</h3>
+                                <button
+                                    x-on:click="copy()"
+                                    type="button"
+                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
+                                    <span class="swap-stack">
+                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
+                                        <span
+                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                            x-cloak
+                                            role="status"
+                                            data-es="Copiado">Copied</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <p
+                                x-ref="source"
+                                data-es="Sonco reúne en un solo lugar los inmuebles, la publicación en portales, el CRM y la web de la agencia. Creado por un agente inmobiliario local, para agencias en España."
+                                class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco brings an agency&rsquo;s listings, portal publishing, CRM and website together in one place. Built by a local estate agent, for agencies in Spain.</p>
+                        </li>
+                        <li x-data="copyable()" class="py-6 first:pt-0 last:pb-0">
+                            <div class="flex items-center justify-between gap-6 mb-2">
+                                <h3 data-es="Completa" class="text-[16.5px] font-medium text-ink">Full</h3>
+                                <button
+                                    x-on:click="copy()"
+                                    type="button"
+                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
+                                    <span class="swap-stack">
+                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar">Copy</span>
+                                        <span
+                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                            x-cloak
+                                            role="status"
+                                            data-es="Copiado">Copied</span>
+                                    </span>
+                                </button>
+                            </div>
+                            <p
+                                x-ref="source"
+                                data-es="Sonco es la plataforma inmobiliaria para agencias en España. Las agencias gestionan sus inmuebles, contactos y operaciones en un solo lugar, publican automáticamente en los principales portales inmobiliarios y tienen una web con sus últimos inmuebles. Funciona en inglés y en español, y la ha creado un agente inmobiliario local, no una empresa de software."
+                                class="max-w-lg text-pretty text-[15.5px] leading-[1.7] text-muted">Sonco is the real estate platform for agencies in Spain. Agencies manage their listings, contacts and deals in one place, publish automatically to major property portals, and get a website that shows their latest listings. It works in English and Spanish, and was built by a local estate agent, not a software company.</p>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
@@ -656,41 +647,35 @@
             </section>
 
             <section id="signature" class="px-5 py-16 md:px-10 md:py-24">
-                <div class="max-w-290 mx-auto">
-                    <div class="grid gap-10 md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
-                        <div data-reveal class="space-y-3">
-                            <h2 data-es="Firma de correo" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Email signature</h2>
-                            <p
-                                data-es='Cópiala, pégala en los ajustes de firma de tu correo y rellena tus datos.'
-                                class="text-[17px] leading-[1.6] text-pretty text-muted">Copy it, paste it into your email app&rsquo;s signature settings, then fill in your details.</p>
+                <div class="grid max-w-290 gap-10 mx-auto md:grid-cols-[minmax(0,380px)_1fr] md:gap-20">
+                    <div data-reveal class="space-y-3">
+                        <h2 data-es="Firma de correo" class="text-[clamp(1.75rem,1.51rem+1.09vw,2rem)] font-medium leading-[1.12] tracking-[-0.028em]">Email signature</h2>
+                        <p
+                            data-es='Cópiala, pégala en los ajustes de firma de tu correo y rellena tus datos.'
+                            class="text-[17px] leading-[1.6] text-pretty text-muted">Copy it, paste it into your email app&rsquo;s signature settings, then fill in your details.</p>
+                    </div>
+                    <div data-reveal x-data="copyable()">
+                        <!-- Inline styles: this is pasted into an email as it stands -->
+                        <div x-ref="source" class="p-6 bg-white rounded-lg outline-1 -outline-offset-1 outline-black/10 shadow-xs md:p-8">
+                            <p data-es="[Tu nombre]" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:bold;color:#27272A">[Your name]</p>
+                            <p data-es="[Tu puesto], Sonco" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#52525C">[Your role], Sonco</p>
+                            <p data-es="[Teléfono]" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#52525C">[Phone]</p>
+                            <p style="margin:14px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;"><a href="https://sonco.ai" style="color:#27272A"><img src="/brand/logo-black.png" width="96" height="24" alt="Sonco" style="display:block;border:0"></a></p>
                         </div>
-                        <div data-reveal x-data="copyable()">
-                            <div class="p-6 bg-white rounded-lg outline-1 -outline-offset-1 outline-black/10 shadow-xs md:p-8">
-                                <!-- Inline styles: this is pasted into an email as it stands -->
-                                <div x-ref="source">
-                                    <p data-es="[Tu nombre]" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:bold;color:#27272A">[Your name]</p>
-                                    <p data-es="[Tu puesto], Sonco" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#52525C">[Your role], Sonco</p>
-                                    <p data-es="[Teléfono]" style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#52525C">[Phone]</p>
-                                    <p style="margin:14px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;"><a href="https://sonco.ai" style="color:#27272A"><img src="/brand/logo-black.png" width="96" height="24" alt="Sonco" style="display:block;border:0"></a></p>
-                                </div>
-                            </div>
-                            <div class="mt-5">
-                                <button
-                                    x-on:click="copy(true)"
-                                    type="button"
-                                    class="btn-soft shrink-0 px-4 py-2 text-[13.5px] leading-5">
-                                    <span class="swap-stack">
-                                        <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar firma">Copy signature</span>
-                                        <span
-                                            x-bind:data-swap="copied ? 'in' : 'out-down'"
-                                            x-bind:aria-hidden="copied ? 'false' : 'true'"
-                                            x-cloak
-                                            role="status"
-                                            data-es="Copiado">Copied</span>
-                                    </span>
-                                </button>
-                            </div>
-                        </div>
+                        <button
+                            x-on:click="copy(true)"
+                            type="button"
+                            class="btn-soft mt-5 px-4 py-2 text-[13.5px] leading-5">
+                            <span class="swap-stack">
+                                <span x-bind:data-swap="copied ? 'out-up' : 'in'" data-es="Copiar firma">Copy signature</span>
+                                <span
+                                    x-bind:data-swap="copied ? 'in' : 'out-down'"
+                                    x-bind:aria-hidden="copied ? 'false' : 'true'"
+                                    x-cloak
+                                    role="status"
+                                    data-es="Copiado">Copied</span>
+                            </span>
+                        </button>
                     </div>
                 </div>
             </section>
