@@ -44,3 +44,9 @@ test("a question sent without a script comes back to the form, where its answer 
         assert.ok(read("index.html").includes(`id="${section.slice(2)}"`), `${section} is not on the homepage`);
     }
 });
+
+test("every path the Worker answers reaches it before the assets do", () => {
+    const first = JSON.parse(read("wrangler.jsonc").match(/"run_worker_first": (\[[^\]]*\])/)[1]);
+    const answered = [...read("worker.mjs").matchAll(/url\.pathname [!=]== "([^"]+)"/g)].map((match) => match[1]);
+    assert.deepEqual(first.toSorted(), answered.toSorted());
+});
